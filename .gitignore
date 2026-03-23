@@ -1,0 +1,6 @@
+.continue
+.env
+__pycache__
+venv
+gitmind-mcp
+.DS_Store
